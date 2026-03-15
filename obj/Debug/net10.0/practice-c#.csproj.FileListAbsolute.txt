@@ -1,0 +1,14 @@
+C:\CRISTHIAN\APRENDIENDO\practice-c#\bin\Debug\net10.0\practice-c#.exe
+C:\CRISTHIAN\APRENDIENDO\practice-c#\bin\Debug\net10.0\practice-c#.deps.json
+C:\CRISTHIAN\APRENDIENDO\practice-c#\bin\Debug\net10.0\practice-c#.runtimeconfig.json
+C:\CRISTHIAN\APRENDIENDO\practice-c#\bin\Debug\net10.0\practice-c#.dll
+C:\CRISTHIAN\APRENDIENDO\practice-c#\bin\Debug\net10.0\practice-c#.pdb
+C:\CRISTHIAN\APRENDIENDO\practice-c#\obj\Debug\net10.0\practice-c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\CRISTHIAN\APRENDIENDO\practice-c#\obj\Debug\net10.0\practice-c#.AssemblyInfoInputs.cache
+C:\CRISTHIAN\APRENDIENDO\practice-c#\obj\Debug\net10.0\practice-c#.AssemblyInfo.cs
+C:\CRISTHIAN\APRENDIENDO\practice-c#\obj\Debug\net10.0\practice-c#.csproj.CoreCompileInputs.cache
+C:\CRISTHIAN\APRENDIENDO\practice-c#\obj\Debug\net10.0\practice-c#.dll
+C:\CRISTHIAN\APRENDIENDO\practice-c#\obj\Debug\net10.0\refint\practice-c#.dll
+C:\CRISTHIAN\APRENDIENDO\practice-c#\obj\Debug\net10.0\practice-c#.pdb
+C:\CRISTHIAN\APRENDIENDO\practice-c#\obj\Debug\net10.0\practice-c#.genruntimeconfig.cache
+C:\CRISTHIAN\APRENDIENDO\practice-c#\obj\Debug\net10.0\ref\practice-c#.dll
